@@ -1,0 +1,198 @@
+# ==============================================================================
+# TEMPLATE MASTER CV — SOURCE DE VÉRITÉ (COPIER VERS master/cv_master.yaml)
+# ------------------------------------------------------------------------------
+# Astuce : lance `python scripts/init_profile.py` pour pré-remplir ce fichier
+# automatiquement avec tes informations personnelles.
+# ==============================================================================
+
+meta:
+  schema_version: "1.1"
+  owner: "Alex MARTIN"
+
+guardrails:
+  confidentiality:
+    - "Exemple : ne pas citer de noms de clients ou d'algorithmes sous NDA."
+  accuracy_rules:
+    - "Exemple : toujours vérifier les dates, scores de langue et intitulés de poste."
+
+identity:
+  name: "Alex MARTIN"
+  photo: "photo.jpeg"
+  contact:
+    location: "Lyon, France"
+    mobility: "France / Remote"
+    phone: "+33 6 00 00 00 00"
+    email: "alex.martin@example.com"
+    linkedin: "linkedin.com/in/alex-martin"
+
+variants:
+  primary:
+    fr:
+      title: "Ingénieur Logiciel & Systèmes — Backend / IA"
+      subtitle: "Architecture Distribuée • Python / C++ • Temps Réel"
+      summary: >-
+        Ingénieur logiciel spécialisé en systèmes distribués, traitement de données temps réel et intégration
+        d'IA (Python, C++, Docker). J'allie rigueur technique, performance et pragmatisme produit.
+    en:
+      title: "Software & Systems Engineer — Backend / AI"
+      subtitle: "Distributed Architecture • Python / C++ • Real-Time Systems"
+      summary: >-
+        Software Engineer specializing in distributed systems, real-time data pipelines, and AI integration
+        (Python, C++, Docker). Combining engineering rigor, performance optimization, and product focus.
+
+  tech_pm:
+    fr:
+      title: "Chef de Projet Technique IT & Innovation"
+      subtitle: "Pilotage Technique • Systèmes & IA • Coordination Équipes"
+      summary: >-
+        Ingénieur avec double compétence en développement logiciel (Python, C++, Cloud) et pilotage de projets
+        techniques complexes. Habitué à faire le lien entre équipes R&D, produit et partenaires.
+    en:
+      title: "Technical Project Manager — Software & AI"
+      subtitle: "Technical Delivery • Systems & AI • Cross-Team Coordination"
+      summary: >-
+        Engineer combining hands-on software development (Python, C++, Cloud) with complex technical project
+        delivery across engineering, product, and partner teams.
+
+verified_facts:
+  name: "Alex MARTIN"
+  email: "alex.martin@example.com"
+  phone: "+33 6 00 00 00 00"
+  linkedin: "linkedin.com/in/alex-martin"
+  photo: "photo.jpeg"
+
+  employers:
+    - aliases: ["TechNova Labs"]
+      years: ["2024", "2025", "2026", "Présent", "Present"]
+    - aliases: ["DataBridge Solutions"]
+      years: ["2023", "6 mois", "6 months"]
+    - aliases: ["Université de Lyon", "Laboratoire Informatique"]
+      years: ["2022", "5 mois", "5 months"]
+
+  education_institutions:
+    - aliases: ["École d'Ingénieurs Exemple"]
+      years: ["2018", "2023"]
+
+  # Motifs globalement interdits sur tout CV compilé (optionnel)
+  forbidden_cv_patterns: []
+
+  # Règles de confidentialité ou d'exactitude par expérience (optionnel)
+  experience_guardrails: []
+
+fr:
+  language: "fr"
+  identity:
+    name: "Alex MARTIN"
+    title: "Ingénieur Logiciel & Systèmes — Backend / IA"
+    subtitle: "Architecture Distribuée • Python / C++ • Temps Réel"
+    photo: "photo.jpeg"
+    contact:
+      location: "Lyon, France (Mobilité France / Remote)"
+      phone: "+33 6 00 00 00 00"
+      email: "alex.martin@example.com"
+      linkedin: "linkedin.com/in/alex-martin"
+  summary: >-
+    Ingénieur logiciel spécialisé en systèmes distribués, traitement de données temps réel et intégration de
+    modèles d'IA (Python, C++, Docker). Expérimenté en conception d'architectures robustes et coordination
+    d'équipes techniques, j'allie exigence de qualité, performance et pragmatisme produit.
+  skills:
+    - category: "Développement & Architecture"
+      items: "Python, C++, TypeScript, APIs REST & WebSockets, conception orientée objet, tests automatisés"
+    - category: "Data, IA & Calcul"
+      items: "PyTorch, NumPy, SciPy, OpenCV, pipelines temps réel, évaluation et benchmarking de modèles"
+    - category: "Systèmes, Cloud & DevOps"
+      items: "Linux, Docker, Git, CI/CD, PostgreSQL, supervision, sécurité applicative"
+    - category: "Gestion de Projet & Méthodes"
+      items: "Cadrage technique, spécifications, Agile/Scrum, coordination multi-équipes, documentation"
+  experiences:
+    - role: "Ingénieur Logiciel R&D — Systèmes Temps Réel"
+      organization: "TechNova Labs, Lyon"
+      period: "Janv. 2024 – Présent"
+      bullets:
+        - "**Architecture & Performance :** Conception d'un pipeline de traitement de flux temps réel en Python/C++."
+        - "**Benchmarks & Qualité :** Mise en place de protocoles d'évaluation automatisés et intégration continue."
+        - "**Coordination Technique :** Interface entre équipes produit, data et partenaires industriels."
+    - role: "Ingénieur Développement & Data (Stage fin d'études)"
+      organization: "DataBridge Solutions, Paris"
+      period: "2023 (6 mois)"
+      bullets:
+        - "Développement de microservices Python conteneurisés sous Docker et automatisation de flux ETL."
+        - "Rédaction de spécifications techniques, revues de code et déploiement en production."
+    - role: "Assistant Ingénieur Recherche (Stage)"
+      organization: "Laboratoire Informatique — Université de Lyon"
+      period: "2022 (5 mois)"
+      bullets:
+        - "Prototypage d'outils logiciels expérimentaux en C++ et réalisation d'études comparatives reproductibles."
+        - "Co-rédaction d'une note technique présentant la méthodologie et les résultats."
+  projects:
+    - name: "Moteur de simulation temps réel"
+      meta: "C++ / OpenGL — Projet académique"
+      description: "Développement from scratch d'un moteur de rendu et de simulation physique avec optimisation mémoire."
+    - name: "Plateforme auto-hébergée de services IA"
+      meta: "Linux / Docker — 2024 – Présent"
+      description: "Administration d'un serveur conteneurisé et déploiement local de modèles d'IA open-source."
+  education:
+    - degree: "Diplôme d'Ingénieur (Bac+5) — Informatique & Systèmes"
+      school: "École d'Ingénieurs Exemple"
+      period: "2018 – 2023"
+  languages: "Français (natif) • Anglais (courant, C1) • Espagnol (B1)"
+  interests: "Veille technologique (IA, open-source) • Impression 3D • Randonnée • Jeux de société"
+
+en:
+  language: "en"
+  identity:
+    name: "Alex MARTIN"
+    title: "Software & Systems Engineer — Backend / AI"
+    subtitle: "Distributed Architecture • Python / C++ • Real-Time Systems"
+    photo: "photo.jpeg"
+    contact:
+      location: "Lyon, France (Relocation: France / Remote)"
+      phone: "+33 6 00 00 00 00"
+      email: "alex.martin@example.com"
+      linkedin: "linkedin.com/in/alex-martin"
+  summary: >-
+    Software Engineer specializing in distributed systems, real-time data pipelines, and AI integration
+    (Python, C++, Docker). Experienced in building reliable software architectures and collaborating across
+    product, research, and engineering teams.
+  skills:
+    - category: "Software & Architecture"
+      items: "Python, C++, TypeScript, REST APIs & WebSockets, object-oriented design, automated testing"
+    - category: "Data, AI & Computing"
+      items: "PyTorch, NumPy, SciPy, OpenCV, real-time pipelines, model evaluation and benchmarking"
+    - category: "Systems, Cloud & DevOps"
+      items: "Linux, Docker, Git, CI/CD, PostgreSQL, monitoring, application security"
+    - category: "Project Delivery & Methods"
+      items: "Technical scoping, specifications, Agile/Scrum, cross-team coordination, documentation"
+  experiences:
+    - role: "R&D Software Engineer — Real-Time Systems"
+      organization: "TechNova Labs, Lyon"
+      period: "Jan. 2024 – Present"
+      bullets:
+        - "**Architecture & Performance:** Built a real-time data processing pipeline in Python/C++."
+        - "**Benchmarks & Quality:** Set up automated evaluation protocols and CI pipelines."
+        - "**Technical Coordination:** Bridged product, data, and industrial partner teams."
+    - role: "Software & Data Engineer (Capstone Internship)"
+      organization: "DataBridge Solutions, Paris"
+      period: "2023 (6 months)"
+      bullets:
+        - "Built containerized Python microservices with Docker and automated ETL workflows."
+        - "Authored technical specifications, conducted code reviews, and supported production releases."
+    - role: "Research Engineering Assistant (Internship)"
+      organization: "Computer Science Lab — Université de Lyon"
+      period: "2022 (5 months)"
+      bullets:
+        - "Prototyped experimental C++ software tools and ran reproducible benchmark studies."
+        - "Co-authored a technical report documenting methodology and results."
+  projects:
+    - name: "Real-Time Simulation Engine"
+      meta: "C++ / OpenGL — Academic Project"
+      description: "Built a rendering and physics simulation engine from scratch with memory optimization."
+    - name: "Self-Hosted Local AI Platform"
+      meta: "Linux / Docker — 2024 – Present"
+      description: "Administered a containerized Linux server and deployed local open-source AI models."
+  education:
+    - degree: "M.Sc. in Engineering — Computer Science & Systems"
+      school: "École d'Ingénieurs Exemple"
+      period: "2018 – 2023"
+  languages: "French (Native) • English (Fluent, C1) • Spanish (B1)"
+  interests: "Tech Watch (AI, Open-Source) • 3D Printing • Hiking • Board Games"

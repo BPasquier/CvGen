@@ -1,0 +1,184 @@
+# ==============================================================================
+# TEMPLATE PROFIL DE CIBLAGE & VEILLE (COPIER VERS master/profile.yaml)
+# ------------------------------------------------------------------------------
+# Astuce : lance `python scripts/init_profile.py` pour générer ce fichier.
+# ==============================================================================
+
+candidate:
+  name: "Alex MARTIN"
+  experience_years: 2
+  education_level: "Bac+5 / Ingénieur"
+  languages: ["fr", "en"]
+  current_location: "Lyon, France"
+
+targeting:
+  target_roles:
+    - "Ingénieur Logiciel / Backend / Systèmes"
+    - "Ingénieur IA / Data / Vision"
+    - "Chef de Projet IT / Technique"
+
+  target_organization_types:
+    - "Scale-ups / DeepTech / Éditeurs logiciels"
+    - "Grands groupes industriels & technologiques"
+    - "Laboratoires & instituts de recherche"
+
+  target_locations:
+    priority_1:
+      - "Paris"
+      - "Île-de-France"
+      - "Lyon"
+    priority_2:
+      - "Toulouse"
+      - "Grenoble"
+      - "Lille"
+      - "Remote France"
+
+  contract_types_preferred:
+    - "CDI"
+    - "CDD"
+
+  dealbreakers:
+    - "Stage / Alternance uniquement"
+    - "Poste purement commercial"
+
+scoring_rubric:
+  blocks:
+    A_technical_match:
+      label: "Adéquation Technique"
+      weight: 0.30
+      strong_signals:
+        - "python"
+        - "c++"
+        - "pytorch"
+        - "docker"
+        - "linux"
+        - "project manager"
+        - "chef de projet"
+    B_role_scope:
+      label: "Missions & Périmètre"
+      weight: 0.20
+    C_org_fit:
+      label: "Type d'organisation"
+      weight: 0.15
+    D_location_mobility:
+      label: "Localisation & Mobilité"
+      weight: 0.15
+    E_seniority_contract:
+      label: "Séniorité & Contrat"
+      weight: 0.10
+    F_impact_growth:
+      label: "Potentiel & Évolution"
+      weight: 0.10
+
+  thresholds:
+    strong_go: 4.0
+    selective_go: 3.3
+    skip: 3.29
+
+scanner_filters:
+  defaults:
+    country: "france"             # france | francophone | france_lux | eu | all
+    lang: "all"                   # fr | en | all
+    contracts: ["cdi", "cdd"]
+    exclude_contracts: ["stage", "alternance", "these", "postdoc"]
+
+  country_patterns:
+    france:
+      - "france"
+      - "paris"
+      - "saclay"
+      - "palaiseau"
+      - "île-de-france"
+      - "ile-de-france"
+      - "lyon"
+      - "toulouse"
+      - "grenoble"
+      - "lille"
+      - "rennes"
+      - "nantes"
+      - "bordeaux"
+      - "marseille"
+      - "nice"
+      - "sophia"
+      - "strasbourg"
+      - "metz"
+      - "nancy"
+      - "montpellier"
+    luxembourg:
+      - "luxembourg"
+      - "esch-sur-alzette"
+      - "belval"
+    belgique:
+      - "belgium"
+      - "belgique"
+      - "brussels"
+      - "bruxelles"
+      - "louvain"
+      - "leuven"
+      - "liège"
+      - "liege"
+      - "namur"
+      - "ghent"
+      - "gand"
+    suisse:
+      - "switzerland"
+      - "suisse"
+      - "geneva"
+      - "genève"
+      - "lausanne"
+      - "zurich"
+      - "zürich"
+      - "neuchâtel"
+      - "berne"
+      - "basel"
+      - "bâle"
+    eu:
+      - "germany"
+      - "allemagne"
+      - "munich"
+      - "berlin"
+      - "netherlands"
+      - "amsterdam"
+      - "united kingdom"
+      - "london"
+      - "spain"
+      - "barcelona"
+      - "madrid"
+      - "europe"
+
+  include_keywords:
+    - "python"
+    - "c++"
+    - "backend"
+    - "software engineer"
+    - "ingénieur logiciel"
+    - "data engineer"
+    - "machine learning"
+    - "deep learning"
+    - "devops"
+    - "chef de projet"
+    - "project manager"
+    - "product owner"
+
+  exclude_keywords:
+    - "stage"
+    - "stagiaire"
+    - "internship"
+    - "intern"
+    - "alternance"
+    - "alternant"
+    - "apprentissage"
+    - "thèse"
+    - "phd"
+    - "post-doc"
+    - "postdoc"
+    - "doctorant"
+    - "candidature spontanée"
+    - "commercial"
+    - "sales"
+    - "marketing"
+    - "ressources humaines"
+    - "comptable"
+    - "directeur"
+    - "vp"
+    - "head of"

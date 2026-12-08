@@ -1,0 +1,384 @@
+@page {
+  size: A4 portrait;
+  margin: 0;
+}
+
+:root {
+  --text-main: #1E293B;
+  --text-strong: #0F172A;
+  --text-muted: #475569;
+  --accent: #1B365D;
+  --accent-soft: #F8FAFC;
+  --border: #E2E8F0;
+  --page-pad-y: 12mm;
+  --page-pad-x: 11mm;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  width: 210mm;
+  min-height: 297mm;
+  background: #FFFFFF;
+  color: var(--text-main);
+  font-family: 'IBM Plex Sans', 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif;
+  font-size: 9.1pt;
+  line-height: 1.37;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+.page {
+  width: 210mm;
+  height: 297mm;
+  padding: var(--page-pad-y) var(--page-pad-x);
+  background: #FFFFFF;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  overflow: hidden;
+}
+
+/* ---------------- Header ---------------- */
+.cv-header {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding-bottom: 9px;
+  border-bottom: 1.5px solid var(--accent);
+}
+
+.header-top {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.photo-wrap {
+  flex: 0 0 78px;
+  width: 78px;
+  height: 78px;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 1.5px solid #CBD5E1;
+  background: var(--accent-soft);
+}
+
+.photo-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 24%;
+  transform: scale(1.13);
+  transform-origin: 50% 34%;
+  display: block;
+}
+
+.identity-block {
+  flex: 1;
+  min-width: 0;
+}
+
+.identity-name {
+  font-size: 20pt;
+  font-weight: 700;
+  color: var(--text-strong);
+  letter-spacing: -0.015em;
+  line-height: 1.12;
+}
+
+.identity-title {
+  font-size: 10.6pt;
+  font-weight: 600;
+  color: var(--accent);
+  margin-top: 2.5px;
+  line-height: 1.24;
+}
+
+.identity-subtitle {
+  font-size: 8.9pt;
+  font-weight: 500;
+  color: var(--text-muted);
+  margin-top: 2px;
+  line-height: 1.24;
+}
+
+.contact-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  flex-wrap: nowrap;
+  padding: 5px 10px;
+  background: var(--accent-soft);
+  border: 1px solid var(--border);
+  border-radius: 5px;
+  font-size: 7.4pt;
+  color: var(--text-main);
+}
+
+.contact-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  white-space: nowrap;
+  color: var(--text-main);
+  text-decoration: none;
+}
+
+a.contact-item:hover {
+  color: var(--accent);
+  text-decoration: underline;
+}
+
+.contact-icon {
+  width: 10.5px;
+  height: 10.5px;
+  flex: 0 0 10.5px;
+  color: var(--accent);
+}
+
+/* ---------------- Summary ---------------- */
+.summary {
+  margin-top: 9px;
+  padding: 2px 0 2px 11px;
+  border-left: 2.5px solid var(--accent);
+  font-size: 9.15pt;
+  line-height: 1.39;
+  text-wrap: pretty;
+  color: var(--text-main);
+}
+
+/* ---------------- Sections ---------------- */
+.section {
+  margin-top: 12px;
+}
+
+.section-title {
+  font-size: 9.4pt;
+  font-weight: 700;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  color: var(--accent);
+  padding-bottom: 3px;
+  margin-bottom: 6.5px;
+  border-bottom: 1px solid var(--border);
+}
+
+/* ---------------- Skills 2x2 Grid ---------------- */
+.skills-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6.5px 9px;
+}
+
+.skill-card {
+  background: var(--accent-soft);
+  border: 1px solid var(--border);
+  border-left: 2.5px solid var(--accent);
+  border-radius: 4px;
+  padding: 5.5px 7.5px;
+}
+
+.skill-category {
+  font-size: 8.65pt;
+  font-weight: 700;
+  color: var(--accent);
+  margin-bottom: 2px;
+  line-height: 1.24;
+}
+
+.skill-items {
+  font-size: 7.95pt;
+  letter-spacing: -0.016em;
+  color: var(--text-main);
+  line-height: 1.35;
+}
+
+/* ---------------- Experiences ---------------- */
+.exp-list {
+  display: flex;
+  flex-direction: column;
+  gap: 9.5px;
+}
+
+.exp-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 10px;
+}
+
+.exp-role {
+  font-size: 9.55pt;
+  font-weight: 700;
+  color: var(--text-strong);
+  line-height: 1.25;
+}
+
+.exp-period {
+  font-size: 8.5pt;
+  font-weight: 500;
+  color: var(--text-muted);
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.exp-org {
+  font-size: 8.85pt;
+  font-weight: 600;
+  color: var(--accent);
+  margin-top: 1px;
+  margin-bottom: 3.5px;
+  line-height: 1.24;
+}
+
+.exp-bullets {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 3.2px;
+}
+
+.exp-bullets li {
+  position: relative;
+  padding-left: 10.5px;
+  font-size: 8.95pt;
+  line-height: 1.36;
+  letter-spacing: -0.005em;
+  text-wrap: pretty;
+  color: var(--text-main);
+}
+
+.exp-bullets li::before {
+  content: "";
+  position: absolute;
+  left: 1px;
+  top: 6px;
+  width: 4px;
+  height: 4px;
+  border-radius: 1px;
+  background: var(--accent);
+}
+
+strong {
+  font-weight: 600;
+  color: var(--text-strong);
+}
+
+/* ---------------- Projects ---------------- */
+.project-list {
+  display: flex;
+  flex-direction: column;
+  gap: 6.5px;
+}
+
+.project-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 10px;
+}
+
+.project-name {
+  font-size: 9.3pt;
+  font-weight: 700;
+  color: var(--text-strong);
+  line-height: 1.25;
+}
+
+.project-meta {
+  font-size: 8.4pt;
+  font-weight: 500;
+  color: var(--text-muted);
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.project-desc {
+  font-size: 9pt;
+  line-height: 1.36;
+  color: var(--text-main);
+  margin-top: 1.5px;
+}
+
+/* ---------------- Bottom Block: Education & Extra ---------------- */
+.bottom-block {
+  margin-top: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 10.5px;
+}
+
+.bottom-block .section {
+  margin-top: 0;
+}
+
+.edu-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 10px;
+}
+
+.edu-main {
+  font-size: 9.15pt;
+  line-height: 1.32;
+  color: var(--text-main);
+}
+
+.edu-degree {
+  font-weight: 700;
+  color: var(--text-strong);
+}
+
+.edu-school {
+  font-weight: 600;
+  color: var(--accent);
+}
+
+.edu-period {
+  font-size: 8.5pt;
+  font-weight: 500;
+  color: var(--text-muted);
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.extra-list {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.extra-row {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+  font-size: 9pt;
+  line-height: 1.36;
+}
+
+.extra-label {
+  font-weight: 700;
+  color: var(--accent);
+  white-space: nowrap;
+  flex: 0 0 auto;
+}
+
+.extra-value {
+  color: var(--text-main);
+}
+
+@media print {
+  html, body {
+    width: 210mm;
+    height: 297mm;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+}

@@ -1,0 +1,59 @@
+# ==============================================================================
+# TEMPLATE PORTAILS DE VEILLE (COPIER VERS master/portals.yaml)
+# ------------------------------------------------------------------------------
+# Types supportés par scripts/scan_jobs.py :
+#   - greenhouse      : API JSON publique Greenhouse (token = slug board)
+#   - lever           : API JSON publique Lever (token = slug entreprise)
+#   - ashby           : API JSON publique Ashby (token = slug board)
+#   - smartrecruiters : API JSON publique SmartRecruiters (token = company id)
+#   - rss             : Flux RSS / Atom standard
+#   - playwright      : Page carrière JS dynamique (Chromium headless)
+# ==============================================================================
+
+sources:
+  # Exemples d'APIs ATS JSON publiques (rapides)
+  - name: "Bosch Group"
+    category: "Industrie / Tech"
+    type: "smartrecruiters"
+    token: "BoschGroup"
+    enabled: true
+    location_hint: "France / EU"
+
+  - name: "Helsing (EU)"
+    category: "DeepTech / IA"
+    type: "greenhouse"
+    token: "helsing"
+    enabled: true
+    location_hint: "Paris / EU"
+
+  - name: "Wayve (EU)"
+    category: "IA / Mobilité"
+    type: "ashby"
+    token: "wayve"
+    enabled: true
+    location_hint: "EU"
+
+  # Exemples de portails FR via Playwright
+  - name: "INRIA (Offres Ingénieurs)"
+    category: "Recherche publique"
+    type: "playwright"
+    enabled: true
+    url: "https://jobs.inria.fr/public/classic/fr/offres"
+    url_must_contain: "/offres/"
+    location_hint: "France"
+
+  - name: "Thales — Chef de Projet IT"
+    category: "Grand groupe Tech"
+    type: "playwright"
+    enabled: true
+    url: "https://careers.thalesgroup.com/fr/fr/search-results?keywords=chef%20de%20projet%20IT"
+    url_must_contain: "/job/"
+    location_hint: "France"
+
+  - name: "CEA (Emploi & R&D)"
+    category: "Recherche publique"
+    type: "playwright"
+    enabled: true
+    url: "https://www.emploi.cea.fr/offre-de-emploi/liste-offres.aspx"
+    url_must_contain: "emploi-"
+    location_hint: "France"

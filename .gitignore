@@ -1,0 +1,32 @@
+# ==============================================================================
+# DONNÉES PERSONNELLES & ARTEFACTS LOCAUX (NE JAMAIS POUSSER SUR GITHUB)
+# ==============================================================================
+
+# CV racine, photo et rendus générés
+cv.yaml
+cv.html
+preview.png
+CV_*.pdf
+Resume_*.pdf
+photo.jpg
+photo.jpeg
+photo.png
+photo.webp
+
+# Couche source de vérité personnelle (seuls les *.example.yaml sont versionnés)
+master/*.yaml
+!master/*.example.yaml
+
+# Candidatures, veille et tracker personnels
+applications/
+inbox/
+tracker.md
+tracker.csv
+
+# Environnements Python & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db

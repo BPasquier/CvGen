@@ -1,0 +1,70 @@
+# Exemple de CV racine (copie vers cv.yaml ou génère via `python scripts/init_profile.py`)
+language: "fr"
+
+identity:
+  name: "Alex MARTIN"
+  title: "Ingénieur Logiciel & Systèmes — Backend / IA"
+  subtitle: "Architecture Distribuée • Python / C++ • Pilotage Technique"
+  photo: "photo.jpeg" # Optionnel : place ta photo à la racine (ignorée par .gitignore)
+  contact:
+    location: "Lyon, France (Mobilité France / Remote)"
+    phone: "+33 6 00 00 00 00"
+    email: "alex.martin@example.com"
+    linkedin: "linkedin.com/in/alex-martin"
+
+summary: >-
+  Ingénieur logiciel spécialisé en systèmes distribués, traitement de données temps réel et intégration de
+  modèles d'IA (Python, C++, Docker). Expérimenté en conception d'architectures robustes et coordination
+  d'équipes techniques, j'allie exigence de qualité, performance et pragmatisme produit.
+
+skills:
+  - category: "Développement & Architecture"
+    items: "Python, C++, TypeScript, APIs REST & WebSockets, conception orientée objet, tests automatisés"
+  - category: "Data, IA & Calcul"
+    items: "PyTorch, NumPy, SciPy, OpenCV, pipelines temps réel, évaluation et benchmarking de modèles"
+  - category: "Systèmes, Cloud & DevOps"
+    items: "Linux, Docker, Git, CI/CD, PostgreSQL, supervision, sécurité applicative"
+  - category: "Gestion de Projet & Méthodes"
+    items: "Cadrage technique, spécifications, Agile/Scrum, coordination multi-équipes, documentation"
+
+experiences:
+  - role: "Ingénieur Logiciel R&D — Systèmes Temps Réel"
+    organization: "TechNova Labs, Lyon"
+    period: "Janv. 2024 – Présent"
+    bullets:
+      - "**Architecture & Performance :** Conception d'un pipeline de traitement de flux temps réel en Python/C++ avec réduction mesurable de la latence bout-en-bout."
+      - "**Benchmarks & Qualité :** Mise en place de protocoles d'évaluation automatisés (précision, robustesse, charge) et intégration continue sous GitLab CI."
+      - "**Coordination Technique :** Interface entre équipes produit, data et partenaires industriels ; animation de démonstrations clients."
+
+  - role: "Ingénieur Développement & Data (Stage fin d'études)"
+    organization: "DataBridge Solutions, Paris"
+    period: "2023 (6 mois)"
+    bullets:
+      - "Développement de microservices Python conteneurisés sous Docker et automatisation de flux ETL."
+      - "Rédaction de spécifications techniques, revues de code et accompagnement au déploiement en production."
+
+  - role: "Assistant Ingénieur Recherche (Stage)"
+    organization: "Laboratoire Informatique — Université de Lyon"
+    period: "2022 (5 mois)"
+    bullets:
+      - "Prototypage d'outils logiciels expérimentaux en C++ et réalisation d'études comparatives reproductibles."
+      - "Co-rédaction d'une note technique présentant la méthodologie et les résultats."
+
+projects:
+  - name: "Moteur de simulation temps réel"
+    meta: "C++ / OpenGL — Projet académique"
+    description: "Développement from scratch d'un moteur de rendu et de simulation physique avec gestion optimisée de la mémoire."
+  - name: "Plateforme auto-hébergée de services IA"
+    meta: "Linux / Docker — 2024 – Présent"
+    description: "Administration d'un serveur conteneurisé et déploiement local de modèles d'IA open-source."
+  - name: "Outil d'analyse de logs & alertes"
+    meta: "Python / PostgreSQL — Projet personnel"
+    description: "Conception d'un collecteur de métriques léger avec tableaux de bord et détection d'anomalies."
+
+education:
+  - degree: "Diplôme d'Ingénieur (Bac+5) — Informatique & Systèmes"
+    school: "École d'Ingénieurs Exemple"
+    period: "2018 – 2023"
+
+languages: "Français (natif) • Anglais (courant, C1) • Espagnol (B1)"
+interests: "Veille technologique (IA, open-source) • Impression 3D • Randonnée • Jeux de société"
